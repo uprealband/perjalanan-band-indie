@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-11-25T16:42:58.251572+00:00",
+  "generatedAt": "2026-11-29T00:57:40.782142+00:00",
   "items": [
     {
       "year": "2004",
@@ -4712,6 +4712,13 @@
       "year": "2026",
       "category": "audio",
       "type": "file",
+      "name": "Uprealband - Believe (Ngebet) - Hybrid Akustik Version).mp3",
+      "path": "archive/2026/audio/Uprealband - Believe (Ngebet) - Hybrid Akustik Version).mp3"
+    },
+    {
+      "year": "2026",
+      "category": "audio",
+      "type": "file",
       "name": "Uprealband - Biarkan Cinta Mengalir (ORIGINAL).mp3",
       "path": "archive/2026/audio/Uprealband - Biarkan Cinta Mengalir (ORIGINAL).mp3"
     },
@@ -4907,7 +4914,7 @@
       "photos": 0,
       "documents": 1,
       "videos": 3,
-      "audio": 85
+      "audio": 86
     }
   }
 }
