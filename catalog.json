@@ -16,9 +16,7 @@
       "duration": "2:21",
       "releaseDate": "2026-01-01",
       "featured": true,
-      "addedAt": "2026-11-29T07:56:18+07:00",
-      "lyricsUrl": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/lyrics/believe-ngebet-hybrid-akustik-version.txt",
-      "detailsUrl": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/details/believe-ngebet-hybrid-akustik-version.md"
+      "addedAt": "2026-11-29T07:56:18+07:00"
     },
     {
       "id": "tuk-raih-cintamu-live-2006-tuk-raih-cintamu-live-2006",
@@ -648,6 +646,24 @@
       "releaseDate": "2026-01-01",
       "featured": false,
       "addedAt": "2026-10-25T03:57:53+07:00"
+    },
+    {
+      "id": "believe-ngebet-edm-bahasa-spanyol-mp3-believe-ngebet-edm-bahasa-spanyol",
+      "type": "music",
+      "title": "Believe-Ngebet-EDM bahasa spanyol.mp3",
+      "artist": "Uprealband",
+      "album": "RE-EVOLUTION",
+      "year": "2026",
+      "genre": "Slow Deep House, Deep Electronic, 70 BPM, minor key, hypnotic nocturnal atmosphere, deep warm sub bass, soft four-on-the-floor kick, spacious percussion, dark ambient synth pads, subtle arpeggios, organic guitar accents, cinematic tension builds, gradual risers, filtered breakdowns, controlled deep drops. Female lead vocalist RAINY THE @ DJ, expressive young female voice, warm clear tone, emotional but controlled, natural Spanish pronunciation, intimate verses, melodic powerful chorus. RAINY also performs playful Spanish spoken DJ dialogue, crowd greetings, teasing and call-and-response. Female vocals only, no male singing, no duet. Live GIG MODE concert ambience, audience responses, rhythmic chants, dynamic tension and release, slow hypnotic groove, atmospheric climax, dramatic live ending. Spoken dialogue remains spoken, never sung.",
+      "version": "Believe Ngebet EDM bahasa spanyol",
+      "universe": "ALBUM",
+      "formats": [],
+      "cover": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/artwork/believe-ngebet-edm-bahasa-spanyol-mp3-believe-ngebet-edm-bahasa-spanyol.jpg",
+      "audio": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/archive/2026/audio/Believe-Ngebet-EDM%20bahasa%20spanyol.mp3",
+      "duration": "4:25",
+      "releaseDate": "2026-01-01",
+      "featured": false,
+      "addedAt": "2026-12-02T03:08:51+07:00"
     },
     {
       "id": "aku-lungo-cover-ku-pergi-uprealband-campur-sari-jawa-gig-mode-version-aku-lungo-cover-ku-pergi-uprealband-campur-sari-jawa-gig-mode-version",
