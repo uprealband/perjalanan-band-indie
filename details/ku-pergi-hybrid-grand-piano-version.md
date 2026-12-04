@@ -33,6 +33,49 @@ Sebuah karya dapat memperoleh bentuk baru tanpa harus kehilangan cerita asalnya.
 
 **Sebelum Uprealband, selalu ada cerita yang lebih dulu dimainkan.**
 
+
+## Lirik
+
+**BIARLAH – UPREALBAND**
+
+Ku tersadar dari mimpi
+
+kau takkan kembali lagi
+
+Kini kuakhiri semua ini
+
+ku sambut cinta darinya.....
+
+Biarlah... ku pergi
+
+Tinggalkan dirimu, sambut cinta ini
+
+Biarlah... ku pergi
+
+Tinggalkan dirimu, buka hati ini
+
+Biarlah...... ah
+
+Tak ada lagi sepi di hati
+
+biar cinta menghampiri
+
+Biarlah... ku pergi
+
+Tinggalkan dirimu, sambut cinta ini
+
+Biarlah... ku pergi
+
+ku tak kan sendiri
+
+ku tak kan sendiri
+
+Biarlah......
+
+ku pergi...
+
+huuuuuu.....
+
 ---
 
 *Dokumentasi historis dan musikal Uprealband. Desember 2026.*
