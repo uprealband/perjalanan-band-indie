@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-04T15:23:09.658664+00:00",
+  "generatedAt": "2026-12-06T00:36:10.769352+00:00",
   "items": [
     {
       "year": "2004",
@@ -4334,6 +4334,13 @@
       "year": "2026",
       "category": "audio",
       "type": "file",
+      "name": "Believe Me (Gantung !) - Hybrid Akstik Version.mp3",
+      "path": "archive/2026/audio/Believe Me (Gantung !) - Hybrid Akstik Version.mp3"
+    },
+    {
+      "year": "2026",
+      "category": "audio",
+      "type": "file",
       "name": "Believe-Ngebet-EDM bahasa spanyol.mp3",
       "path": "archive/2026/audio/Believe-Ngebet-EDM bahasa spanyol.mp3"
     },
@@ -4928,7 +4935,7 @@
       "photos": 0,
       "documents": 1,
       "videos": 3,
-      "audio": 88
+      "audio": 89
     }
   }
 }
