@@ -293,7 +293,7 @@ def make_track(path, previous=None):
     if not formats and re.search(r"\bgig\s*mode\b", f"{title} {version}", flags=re.I):
         formats = ["GIG MODE"]
 
-    return {
+    track = {
         "id": track_id,
         "type": "music",
         "title": title,
@@ -310,6 +310,15 @@ def make_track(path, previous=None):
         "releaseDate": release_date(tags) or clean((previous or {}).get("releaseDate")),
         "featured": bool((previous or {}).get("featured", False)),
     }
+
+    # Editorial links belong to the track metadata. Preserve them whenever
+    # the catalog is regenerated after an audio upload.
+    for field in ("detailUrl", "lyricsUrl"):
+        value = clean((previous or {}).get(field))
+        if value:
+            track[field] = value
+
+    return track
 
 
 def make_podcast(path, previous=None):
