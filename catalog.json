@@ -16,8 +16,8 @@
       "duration": "2:03",
       "releaseDate": "2026-01-01",
       "featured": true,
-      "addedAt": "2026-12-07T05:10:36+07:00",
-      "lyricsUrl": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/lyrics/yang-penting-gaya.txt"
+      "lyricsUrl": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/lyrics/yang-penting-gaya.txt",
+      "addedAt": "2026-12-07T05:10:36+07:00"
     },
     {
       "id": "uprealband-believe-ngebet-hybrid-akustik-version-uprealband-believe-ngebet-hybrid-akustik-version",
@@ -186,6 +186,24 @@
       "releaseDate": "2026-01-01",
       "featured": false,
       "addedAt": "2026-09-15T17:18:45+07:00"
+    },
+    {
+      "id": "mantra-cinta-hybrid-pop-rock-version-uprealband-mantra-cinta-hybrid-pop-rock-version-uprealband",
+      "type": "music",
+      "title": "Mantra Cinta (Hybrid Pop Rock Version) - Uprealband",
+      "artist": "Uprealband",
+      "album": "RE-EVOLUTION",
+      "year": "2026",
+      "genre": "Pop Rock",
+      "version": "Mantra Cinta (Hybrid Pop Rock Version)   Uprealband",
+      "universe": "HYBRID",
+      "formats": [],
+      "cover": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/artwork/mantra-cinta-hybrid-pop-rock-version-uprealband-mantra-cinta-hybrid-pop-rock-version-uprealband.jpg",
+      "audio": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/archive/2026/audio/Mantra%20Cinta%20%28Hybrid%20Pop%20Rock%20Version%29%20-%20Uprealband.mp3",
+      "duration": "2:33",
+      "releaseDate": "2026-01-01",
+      "featured": false,
+      "addedAt": "2026-12-07T05:29:18+07:00"
     },
     {
       "id": "mantra-cinta-hybrid-pop-rock-version",
