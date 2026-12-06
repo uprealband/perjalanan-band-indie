@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-06T00:51:24.381224+00:00",
+  "generatedAt": "2026-12-06T01:35:31.308789+00:00",
   "items": [
     {
       "year": "2004",
@@ -4248,6 +4248,13 @@
     },
     {
       "year": "2026",
+      "category": "videos",
+      "type": "file",
+      "name": "20260314 - Lepaslah Reggae Version - UPREALBAND - WEB.mp4",
+      "path": "archive/2026/videos/20260314 - Lepaslah Reggae Version - UPREALBAND - WEB.mp4"
+    },
+    {
+      "year": "2026",
       "category": "audio",
       "type": "file",
       "name": "2004 vs SEKARANG： Rahasia Vokal Bany Tetap Konsisten! ｜ Podcast Rinjani Radio Depok.mp3",
@@ -4934,7 +4941,7 @@
     "2026": {
       "photos": 0,
       "documents": 1,
-      "videos": 3,
+      "videos": 4,
       "audio": 89
     }
   }
