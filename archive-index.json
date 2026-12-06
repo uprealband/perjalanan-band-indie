@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-06T01:35:31.308789+00:00",
+  "generatedAt": "2026-12-06T22:13:11.348641+00:00",
   "items": [
     {
       "year": "2004",
@@ -4873,6 +4873,13 @@
       "year": "2026",
       "category": "audio",
       "type": "file",
+      "name": "Yang Penting Gaya-Uprealband - Hybrid Pop Rock Version.mp3",
+      "path": "archive/2026/audio/Yang Penting Gaya-Uprealband - Hybrid Pop Rock Version.mp3"
+    },
+    {
+      "year": "2026",
+      "category": "audio",
+      "type": "file",
       "name": "​＂BONGKAR 'FOSIL' DIGITAL： APLIKASI ANDROID UPREALBAND.mp3",
       "path": "archive/2026/audio/​＂BONGKAR 'FOSIL' DIGITAL： APLIKASI ANDROID UPREALBAND.mp3"
     }
@@ -4942,7 +4949,7 @@
       "photos": 0,
       "documents": 1,
       "videos": 4,
-      "audio": 89
+      "audio": 90
     }
   }
 }

@@ -1,6 +1,24 @@
 {
   "tracks": [
     {
+      "id": "yang-penting-gaya-uprealband-hybrid-pop-rock-version-yang-penting-gaya-uprealband-hybrid-pop-rock-version",
+      "type": "music",
+      "title": "Yang Penting Gaya-Uprealband - Hybrid Pop Rock Version",
+      "artist": "Uprealband",
+      "album": "RE-EVOLUTION",
+      "year": "2026",
+      "genre": "Poprock",
+      "version": "Yang Penting Gaya Uprealband   Hybrid Pop Rock Version",
+      "universe": "HYBRID",
+      "formats": [],
+      "cover": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/artwork/yang-penting-gaya-uprealband-hybrid-pop-rock-version-yang-penting-gaya-uprealband-hybrid-pop-rock-version.jpg",
+      "audio": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/archive/2026/audio/Yang%20Penting%20Gaya-Uprealband%20-%20Hybrid%20Pop%20Rock%20Version.mp3",
+      "duration": "2:03",
+      "releaseDate": "2026-01-01",
+      "featured": true,
+      "addedAt": "2026-12-07T05:10:36+07:00"
+    },
+    {
       "id": "uprealband-believe-ngebet-hybrid-akustik-version-uprealband-believe-ngebet-hybrid-akustik-version",
       "type": "music",
       "title": "Uprealband - Believe (Ngebet) - Hybrid Akustik Version)",
