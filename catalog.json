@@ -16,9 +16,9 @@
       "duration": "2:03",
       "releaseDate": "2026-01-01",
       "featured": true,
+      "detailUrl": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/details/yang-penting-gaya.md",
       "lyricsUrl": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/lyrics/yang-penting-gaya.txt",
-      "addedAt": "2026-12-07T05:10:36+07:00",
-      "detailUrl": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/details/yang-penting-gaya.md"
+      "addedAt": "2026-12-07T05:10:36+07:00"
     },
     {
       "id": "uprealband-believe-ngebet-hybrid-akustik-version-uprealband-believe-ngebet-hybrid-akustik-version",
@@ -37,8 +37,8 @@
       "releaseDate": "2026-01-01",
       "featured": true,
       "detailUrl": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/details/believe-ngebet-hybrid-akustik-version.md",
-      "addedAt": "2026-11-29T07:56:18+07:00",
-      "lyricsUrl": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/lyrics/believe-ngebet-hybrid-akustik-version.txt"
+      "lyricsUrl": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/lyrics/believe-ngebet-hybrid-akustik-version.txt",
+      "addedAt": "2026-11-29T07:56:18+07:00"
     },
     {
       "id": "tuk-raih-cintamu-live-2006-tuk-raih-cintamu-live-2006",
@@ -205,9 +205,9 @@
       "duration": "2:33",
       "releaseDate": "2026-01-01",
       "featured": false,
-      "addedAt": "2026-12-07T05:29:18+07:00",
+      "detailUrl": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/details/mantra-cinta-hybrid-pop-rock-version-uprealband-mantra-cinta-hybrid-pop-rock-version-uprealband.md",
       "lyricsUrl": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/lyrics/mantra-cinta-hybrid-pop-rock-version-uprealband-mantra-cinta-hybrid-pop-rock-version-uprealband.txt",
-      "detailUrl": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/details/mantra-cinta-hybrid-pop-rock-version-uprealband-mantra-cinta-hybrid-pop-rock-version-uprealband.md"
+      "addedAt": "2026-12-07T05:29:18+07:00"
     },
     {
       "id": "mantra-cinta-hybrid-pop-rock-version",
@@ -225,9 +225,9 @@
       "duration": "2:39",
       "releaseDate": "2026-01-01",
       "featured": false,
-      "addedAt": "2026-10-19T07:08:20+07:00",
+      "detailUrl": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/details/mantra-cinta-hybrid-pop-rock-version.md",
       "lyricsUrl": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/lyrics/mantra-cinta-hybrid-pop-rock-version.txt",
-      "detailUrl": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/details/mantra-cinta-hybrid-pop-rock-version.md"
+      "addedAt": "2026-10-19T07:08:20+07:00"
     },
     {
       "id": "mantra-cinta-hybrid-akustik-gig-mode-version-uprealband-mantra-cinta-hybrid-akustik-gig-mode-version",
@@ -247,9 +247,9 @@
       "duration": "4:30",
       "releaseDate": "2026-01-01",
       "featured": false,
-      "addedAt": "2026-10-19T06:52:11+07:00",
+      "detailUrl": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/details/mantra-cinta-hybrid-akustik-gig-mode-version-uprealband-mantra-cinta-hybrid-akustik-gig-mode-version.md",
       "lyricsUrl": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/lyrics/mantra-cinta-hybrid-akustik-gig-mode-version-uprealband-mantra-cinta-hybrid-akustik-gig-mode-version.txt",
-      "detailUrl": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/details/mantra-cinta-hybrid-akustik-gig-mode-version-uprealband-mantra-cinta-hybrid-akustik-gig-mode-version.md"
+      "addedAt": "2026-10-19T06:52:11+07:00"
     },
     {
       "id": "let-it-flow-biarkan-cinta-mengalir-ai-jazz-live-english-version-let-it-flow-biarkan-cinta-mengalir-ai-jazz-live-english-version",
@@ -1064,6 +1064,24 @@
       "releaseDate": "2010-01-01",
       "featured": false,
       "addedAt": "2026-09-15T17:16:00+07:00"
+    },
+    {
+      "id": "yang-ku-mau-is-you-akustik-hybrid-version-uprealband-yang-ku-mau-is-you-akustik-hybrid-version",
+      "type": "music",
+      "title": "Yang Ku Mau Is You (Akustik Hybrid Version)",
+      "artist": "Uprealband",
+      "album": "RE-EVOLUTION",
+      "year": "2009",
+      "genre": "Akustik",
+      "version": "Uprealband   Yang Ku Mau Is You (Akustik Hybrid Version)",
+      "universe": "HYBRID",
+      "formats": [],
+      "cover": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/artwork/yang-ku-mau-is-you-akustik-hybrid-version-uprealband-yang-ku-mau-is-you-akustik-hybrid-version.jpg",
+      "audio": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/archive/2026/audio/Uprealband%20-%20Yang%20Ku%20Mau%20Is%20You%20%28Akustik%20Hybrid%20Version%29.mp3",
+      "duration": "3:28",
+      "releaseDate": "2009-01-01",
+      "featured": false,
+      "addedAt": "2026-12-08T21:51:11+07:00"
     },
     {
       "id": "rindu-live-2005-manggung-perdana-formasi-baru-uprealband-rindu-live-2005-manggung-perdana-uprealband-formasi-baru",

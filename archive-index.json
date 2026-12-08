@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-06T22:30:42.235379+00:00",
+  "generatedAt": "2026-12-08T14:52:39.543190+00:00",
   "items": [
     {
       "year": "2004",
@@ -4782,6 +4782,13 @@
       "year": "2026",
       "category": "audio",
       "type": "file",
+      "name": "Uprealband - Yang Ku Mau Is You (Akustik Hybrid Version).mp3",
+      "path": "archive/2026/audio/Uprealband - Yang Ku Mau Is You (Akustik Hybrid Version).mp3"
+    },
+    {
+      "year": "2026",
+      "category": "audio",
+      "type": "file",
       "name": "Uprealband Comeback Diam-Diam… Lagu Barunya Bikin Ayah Nahan Nangis 😭 ｜ Rinjani Radio Depok.mp3",
       "path": "archive/2026/audio/Uprealband Comeback Diam-Diam… Lagu Barunya Bikin Ayah Nahan Nangis 😭 ｜ Rinjani Radio Depok.mp3"
     },
@@ -4956,7 +4963,7 @@
       "photos": 0,
       "documents": 1,
       "videos": 4,
-      "audio": 91
+      "audio": 92
     }
   }
 }
