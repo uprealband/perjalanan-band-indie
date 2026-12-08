@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-08T14:52:39.543190+00:00",
+  "generatedAt": "2026-12-08T15:45:49.308899+00:00",
   "items": [
     {
       "year": "2004",
@@ -4219,6 +4219,13 @@
       "path": "archive/2013/documents/Progress-Recording-Album-ke-2.jpg"
     },
     {
+      "year": "2013",
+      "category": "documents",
+      "type": "file",
+      "name": "Software uprealband mp3 player.exe",
+      "path": "archive/2013/documents/Software uprealband mp3 player.exe"
+    },
+    {
       "year": "2026",
       "category": "documents",
       "type": "file",
@@ -4955,7 +4962,7 @@
     },
     "2013": {
       "photos": 28,
-      "documents": 4,
+      "documents": 5,
       "videos": 0,
       "audio": 0
     },
