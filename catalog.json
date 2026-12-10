@@ -77,6 +77,24 @@
       "addedAt": "2026-09-15T17:18:45+07:00"
     },
     {
+      "id": "tertipu-hybrid-akustik-version-tertipu-hybrid-akustik-version",
+      "type": "music",
+      "title": "Tertipu (Hybrid Akustik Version)",
+      "artist": "Uprealband",
+      "album": "RE-EVOLUTION",
+      "year": "2026",
+      "genre": "Akustik",
+      "version": "Tertipu (Hybrid Akustik Version)",
+      "universe": "HYBRID",
+      "formats": [],
+      "cover": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/artwork/tertipu-hybrid-akustik-version-tertipu-hybrid-akustik-version.jpg",
+      "audio": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/archive/2026/audio/Tertipu%20%28Hybrid%20Akustik%20Version%29.mp3",
+      "duration": "3:18",
+      "releaseDate": "2026-01-01",
+      "featured": false,
+      "addedAt": "2026-12-10T23:41:19+07:00"
+    },
+    {
       "id": "slamet-kentjur-kangen-campur-sari-cover-rindu-uprealband-slamet-kentjur-kangen-campur-sari-cover-rindu-uprealband",
       "type": "cover",
       "title": "Slamet Kentjur - Kangen Campur Sari (Cover Rindu Uprealband)",
@@ -1081,9 +1099,9 @@
       "duration": "3:28",
       "releaseDate": "2009-01-01",
       "featured": false,
+      "detailUrl": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/details/yang-ku-mau-is-you.md",
       "lyricsUrl": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/lyrics/yang-ku-mau-is-you.txt",
-      "addedAt": "2026-12-08T21:51:11+07:00",
-      "detailUrl": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/details/yang-ku-mau-is-you.md"
+      "addedAt": "2026-12-08T21:51:11+07:00"
     },
     {
       "id": "rindu-live-2005-manggung-perdana-formasi-baru-uprealband-rindu-live-2005-manggung-perdana-uprealband-formasi-baru",
