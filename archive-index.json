@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-17T00:56:09.042578+00:00",
+  "generatedAt": "2026-12-17T05:27:41.236788+00:00",
   "items": [
     {
       "year": "2004",
@@ -4306,6 +4306,13 @@
       "year": "2026",
       "category": "audio",
       "type": "file",
+      "name": "Bagaikan Nirwana - (Hybrid Melodic Power Metal Version).mp3",
+      "path": "archive/2026/audio/Bagaikan Nirwana - (Hybrid Melodic Power Metal Version).mp3"
+    },
+    {
+      "year": "2026",
+      "category": "audio",
+      "type": "file",
       "name": "Band Indie Depok yang Pernah Punya Aplikasi Android di Google Play Store ｜ Kisah Uprealband.mp3",
       "path": "archive/2026/audio/Band Indie Depok yang Pernah Punya Aplikasi Android di Google Play Store ｜ Kisah Uprealband.mp3"
     },
@@ -4984,7 +4991,7 @@
       "photos": 0,
       "documents": 1,
       "videos": 4,
-      "audio": 94
+      "audio": 95
     }
   }
 }
