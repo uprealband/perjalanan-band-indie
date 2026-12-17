@@ -92,8 +92,8 @@
       "duration": "3:18",
       "releaseDate": "2026-01-01",
       "featured": false,
-      "addedAt": "2026-12-10T23:41:19+07:00",
-      "lyricsUrl": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/lyrics/tertipu-hybrid-akustik-version.txt"
+      "lyricsUrl": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/lyrics/tertipu-hybrid-akustik-version.txt",
+      "addedAt": "2026-12-10T23:41:19+07:00"
     },
     {
       "id": "slamet-kentjur-kangen-campur-sari-cover-rindu-uprealband-slamet-kentjur-kangen-campur-sari-cover-rindu-uprealband",
@@ -493,6 +493,24 @@
       "releaseDate": "2026-01-01",
       "featured": false,
       "addedAt": "2026-11-25T23:41:14+07:00"
+    },
+    {
+      "id": "hanya-bisa-rindu-rock-blues-hybrid-version-hanya-bisa-rindu-rock-blues-hybrid-version",
+      "type": "music",
+      "title": "Hanya Bisa Rindu (Rock Blues Hybrid Version)",
+      "artist": "Uprealband",
+      "album": "RE-EVOLUTION",
+      "year": "2026",
+      "genre": "Rock Blues",
+      "version": "Hanya Bisa Rindu (Rock Blues Hybrid Version)",
+      "universe": "HYBRID",
+      "formats": [],
+      "cover": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/artwork/hanya-bisa-rindu-rock-blues-hybrid-version-hanya-bisa-rindu-rock-blues-hybrid-version.jpg",
+      "audio": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/archive/2026/audio/Hanya%20Bisa%20Rindu%20%28Rock%20Blues%20Hybrid%20Version%29.mp3",
+      "duration": "3:00",
+      "releaseDate": "2026-01-01",
+      "featured": false,
+      "addedAt": "2026-12-17T07:53:29+07:00"
     },
     {
       "id": "hanya-bisa-rindu-hybrid-gig-mode-version",
