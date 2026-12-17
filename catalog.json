@@ -788,7 +788,8 @@
       "duration": "3:14",
       "releaseDate": "2026-01-01",
       "featured": false,
-      "addedAt": "2026-12-17T12:25:39+07:00"
+      "addedAt": "2026-12-17T12:25:39+07:00",
+      "lyricsUrl": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/lyrics/bagaikan-nirwana.txt"
     },
     {
       "id": "aku-lungo-cover-ku-pergi-uprealband-campur-sari-jawa-gig-mode-version-aku-lungo-cover-ku-pergi-uprealband-campur-sari-jawa-gig-mode-version",
@@ -1341,21 +1342,6 @@
       "releaseDate": "",
       "featured": false,
       "addedAt": "2026-10-25T03:46:42+07:00"
-    },
-    {
-      "id": "bagaikan-nirwana-melodic-power-metal-hybrid-version",
-      "type": "music",
-      "title": "Bagaikan Nirwana",
-      "artist": "Uprealband",
-      "album": "SINGLE",
-      "year": "2026",
-      "genre": "Melodic Power Metal",
-      "version": "Melodic Power Metal Hybrid Version",
-      "universe": "HYBRID",
-      "formats": [],
-      "lyricsUrl": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/lyrics/bagaikan-nirwana.txt",
-      "featured": false,
-      "addedAt": "2026-12-17T12:00:00+07:00"
     }
   ],
   "stories": [
